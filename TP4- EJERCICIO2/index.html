@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Mencanico</title>
+</head>
+
+<body>
+  <h1>Solicitud de Turno</h1>
+
+  <form name="DatoUsuario" method="post" action="#">
+
+    <div>
+      <fieldset>
+        <label for="Nombre">Nombre del Cliente:</label>
+        <input type="text" name="NombreUsuario" id="Nombre" placeholder="Ingrese su nombre Completo" required>
+      </fieldset>
+    </div>
+
+    <div>
+      <fieldset>
+        <label for="Telefono">Telefono del Contacto:</label>
+        <input type="tel" name="TelefonoContacto" id="Telefono" placeholder="Ingrese su telefono" required>
+      </fieldset>
+    </div>
+
+    <div>
+      <fieldset>
+        <label for="Email">Email:</label>
+        <input type="email" name="EmailCliente" id="Email" placeholder="Nombre@dominio.com" required>
+      </fieldset>
+    </div>
+
+    <div>
+      <fieldset>
+        <label for="Marca">Marca del Vehiculo</label>
+        <input type="text" name="MarcaVehiculo" id="Marca" placeholder="Ingrese la marca de su Vehiculo" required>
+      </fieldset>
+    </div>
+
+    <div>
+      <fieldset>
+        <label for="Modelo">Modelo del Vehiculo</label>
+        <input type="text" name="ModeloVehiculo" id="Marca" placeholder="Ingrese el modelo" required>
+      </fieldset>
+    </div>
+
+    <fieldset>
+      <label> Tipo de servicio:</label>
+      <div>
+        <input type="radio" name="Servicio" id="CambioAceite"><label for="CambioAceite">Cambio de aceite </label>
+      </div>
+      <div>
+        <input type="radio" name="Servicio" id="RevGeneral"> <label for="RevGeneral">Revision general </label>
+      </div>
+      <div>
+        <input type="radio" name="Servicio" id="Frenos"><label for="Frenos">Frenos</label>
+      </div>
+      <div>
+        <input type="radio" name="Servicio" id="Otro"><label for="Otro">Otro</label>
+      </div>
+    </fieldset>
+
+    <div>
+      <fieldset>
+        <label>Servicio adicionales:</label>
+        <div>
+          <input type="checkbox" id="lavado"> <label for="lavado">Lavado</label>
+        </div>
+        <div>
+          <input type="checkbox" id="Revision"><label for="Revision">Revision electrica</label>
+        </div>
+        <input type="checkbox" id="Diagnostico"><label for="Diagnostico"> Diagnostico computarizado</label>
+      </fieldset>
+    </div>
+
+    <div>
+      <fieldset>
+        <label for="Fecha">Fecha de turno:</label>
+        <input type="date" name="FechaTurno" id="Fecha" required>
+      </fieldset>
+    </div>
+
+    <div>
+      <label>Comentario:</label>
+      <textarea minlength="10"></textarea>
+    </div>
+
+    <button type="submit">Solicitar Turno</button>
+
+  </form>
+</body>
+
+</html>

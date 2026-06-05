@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripcion</title>
+</head>
+
+<body>
+
+    <h1>FORMULARIO DE INSCRIPCION</h1>
+
+    <form name="DatoUsuario" method="post" action="#">
+
+        <div>
+            <fieldset>
+                <label for=" Nombre">Nombre Completo:</label>
+                <input type=" text" name="NombreCompleto" placeholder="Nombre Completo" id="Nombre" required
+                    minlength="3">
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <label for="Email">Email:</label>
+                <input type="email" name="CorreoElectronico" placeholder="Nombre@dominio.com" id="Email" required>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <label for="Edad">Edad:</label>
+                <input type="number" name="EdadUsuario " placeholder="Ingrese su edad" id="Edad" min="12" required>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <label for="Curso">Curso:</label>
+                <select name="CursoDisponible" id="Curso">
+                    <option value="1">1º año</option>
+                    <option value="2">2º año</option>
+                    <option value="3">3º año</option>
+                    <option value="4">4º año</option>
+                    <option value="5">5º año</option>
+                    <option value="6">6º año</option>
+                    <option value="7">7º año</option>
+                </select>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Turno</legend>
+                <div>
+                    <input type="radio" name="Turno" id="Turno"><label for="Turno">Mañana</label>
+                </div>
+                <div>
+                    <input type="radio" name="Turno" id="Turno"><label for="" Turno>Tarde</label>
+                </div>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Talleres de interes:</legend>
+                <div>
+                    <input type="checkbox" name="categ" id="Taller"><label for="Taller">Programacion</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="categ" id="Taller"><label for="Taller">Robotica</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="catego" id="Taller"><label for="Taller">>Diseño web</label>
+                <div>
+                    <input type="checkbox" name="categ" id="Taller"><label for="Taller">Electronica</label>
+                </div>
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <label for="FechaInscr">Fecha de inscripcion:</label>
+                <input type="date" name="fechaInscripcion" id="FechaInscr">
+            </fieldset>
+        </div>
+
+        <div>
+            <label for="Comentario">Comentarios adicionales:</label>
+            <textarea name="text" cols="35" rows="10" id="Comentario"> </textarea>
+        </div>
+
+        <button type="submit">Inscribirse</button>
+
+    </form>
+</body>
+
+</html>

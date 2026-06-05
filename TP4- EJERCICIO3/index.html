@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Tecnologica</title>
+</head>
+
+<body>
+    <h1>Encuesta sobre Tecnologica</h1>
+    <form name="DatoUsuario" method="post" action="#">
+
+        <label for="Nombre">Nombre:</label>
+        <input type="text" id="Edad" required> <br> <br>
+
+        <label for="Edad">Edad:</label>
+        <input type="text" id="Edad"> <br> <br>
+
+        <label for="Curso">Curso:</label>
+        <input type="text" id="Curso" required> <br> <br>
+
+        <fieldset>
+            <legend>Dispositivo que usa con mayor frecuencia</legend>
+            <input type="radio" name="despositivo">Computadora <br>
+            <input type="radio" name="despositivo">Celular <br>
+            <input type="radio" name="despositivo">Tablet <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Actividad que realiza con tecnologia</legend>
+            <input type="checkbox">Estudiar <br>
+            <input type="checkbox">Jugar <br>
+            <input type="checkbox">Redes Sociales <br>
+            <input type="checkbox">Programar <br>
+            <input type="checkbox">Ver videos
+        </fieldset> <br>
+
+        <label for="HoraUso">Horas de uso:</label>
+        <select name="Hora" id="HoraUso" required>
+            <option">Menos de 1 hora</option>
+                <option">1 a 3 horas</option>
+                    <option">3 a 5 horas</option>
+                        <option">Mas de 5 horas</option>
+        </select> <br> <br>
+
+        <label for="opinion">Opinion:</label> <br>
+        <textarea name="opinion" id="opinion" minlength="5" required></textarea> <br> <br>
+
+        <button type="submit">Enviar encuesta</button>
+    </form>
+
+
+
+
+</body>
+
+</html>

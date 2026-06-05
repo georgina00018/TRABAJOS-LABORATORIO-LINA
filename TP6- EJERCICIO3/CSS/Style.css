@@ -1,0 +1,60 @@
+body{
+    background-color: #c4b9b9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+.diseño
+{
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    width: 40%;
+    margin: 0 auto;
+}
+header
+{
+ background-color: #e6004c;
+ color: white;
+ text-align: center;
+ padding: 20px;
+}
+h2
+{
+   background-color: #e6004c;
+   color: white;
+   padding: 8px;
+}
+h3
+{
+   color: #e6004c;
+   margin-left: 10px;
+}
+em
+{
+    color: #393ce7;; 
+}
+.Rosa
+{
+     background-color: #e6004c;
+     color: #fdfdfd;;
+}
+.Logo
+{
+     background-color: #030303;
+     color: #fdfdfd;
+     text-align: center;
+}
+.Puntos
+{
+     color: #e6004c;
+}
+.Blancas
+{
+   background-color: #ffffff;
+     color: #e6004c;  
+}
+.Centro{
+    desplay: block;
+    margin: 0 auto;
+}
